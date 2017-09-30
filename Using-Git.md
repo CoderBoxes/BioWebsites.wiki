@@ -5,7 +5,7 @@ To use git, I will demonstrate with Git Bash on Windows. Git can be downloaded a
 Go to <https://git-scm.com> and download the Git packages for your OS.
 
 ### Step 2 - Start Git Bash
-The first time you load Git Bash, you will start in your `/home` directory. For Windows users, this is your `C:\Users\` directory. NOTE: For Windows users, you can denote `C:\Users\` as `/c/Users/`.
+The first time you load Git Bash, you will start in your `/home` directory. For Windows users, this is your `C:\Users\` directory. **NOTE:** For Windows users, you can denote `C:\Users\` as `/c/Users/`.
 
 Your Git Bash window should look like this.
 ![logo](https://i.imgur.com/IBrcGiR.png)
@@ -25,7 +25,7 @@ While a small step, this is to illustrate how to navigate your file system. Use 
 
 Create the BioWebsites folder, `cd` into this directory, create a folder using `mkdir` with your GitHub username, then `cd` into this directory. Once you have done this, we will be initializing a local repository using the `git init` command. This local repository is a version control tracking system stored and maintained on your local machine. We will look at adding connectivity with the BioWebsites repository in a later step. Take note of the hidden `.git` folder and the new `(master)` flag on your command line. `(master)` denotes your current checked out branch. More info on this in later steps.
 
-NOTE: While this step is broken down into individual commands, some of these commands can be done with one command.
+**NOTE:** While this step is broken down into individual commands, some of these commands can be done with one command.
 
 ### Step 6 - Create an SSH Key
 ![logo](https://i.imgur.com/yW2MxVh.png)
@@ -34,7 +34,7 @@ Now that our local repository has been created, we need to get authenticated wit
 
 Once you have entered in your password and specified the directory to store your RSA key (I used a slightly modified version of the default path, you can use the defaults if this is your first time.), a SHA256 fingerprint and randomart image are generated. These are blurred for security purposes. Don't share them! 
 
-NOTE: You may add your SSH key to the SSH agent so that you do not have to enter your SSH key password with every commit/push command, but I will not be demonstrating that in this tutorial.
+**NOTE:** You may add your SSH key to the SSH agent so that you do not have to enter your SSH key password with every commit/push command, but I will not be demonstrating that in this tutorial.
 
 ### Step 7 - Add your SSH key to GitHub
 ![logo](https://i.imgur.com/q1pbN4c.png)
@@ -51,7 +51,7 @@ On this page click the green `New SSH Key`. Give your key a recognizeable name, 
 
 Now that we can authenticate with GitHub and we've created our local repository, lets create our first file! Since this was created with the BioWebsites repository in mind, create an HTML file named `index.html` as shown above. Save this file in the directory you initialized as your local repository. Use the `ls -l` list command as shown to verify the file is in your local repository directory.
 
-NOTE: Your changes may exist in the folder but the local repository is not aware of the file yet!
+**NOTE:** Your changes may exist in the folder but the local repository is not aware of the file yet!
 
 ### Step 9 - Commit your changes to the local repository
 ![logo](https://i.imgur.com/vlkAqsI.png)
