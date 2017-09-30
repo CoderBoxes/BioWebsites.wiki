@@ -44,7 +44,7 @@ Navigate to the directory where you stored your SSH key. You may need to enable 
 ![logo](https://i.imgur.com/gGRMwJU.png)
 
 Login to your GitHub account at https://github.com, go to Settings (shown), then SSH and GPG keys.
-On this page click the green `New SSH Key`. Give your key a recognizeable name, mine was named GitHub - BioWebsites, then past your key in the large `Key` text area and click `Add SSH key`.
+On this page click the green `New SSH Key`. Give your key a recognizeable name, mine was named **GitHub - BioWebsites**, then paste your key in the large `Key` text area and click `Add SSH key`.
 
 ### Step 8 - Create your first file
 ![logo](https://i.imgur.com/K9Xp6aj.png)
