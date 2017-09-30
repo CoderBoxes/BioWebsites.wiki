@@ -1,8 +1,8 @@
 ## How to Use Git
-To use git, I will demonstrate with Git Bash on Windows. Git can be downloaded and installed here: <git-scm.com>
+To use git, I will demonstrate with Git Bash on Windows. Git can be downloaded and installed here: <https://git-scm.com>
 ---
 ### Step 1 - Install Git
-Go to <git-scm.com> and download the Git packages for your OS.
+Go to <https://git-scm.com> and download the Git packages for your OS.
 
 ### Step 2 - Start Git Bash
 The first time you load Git Bash, you will start in your `/home` directory. For Windows users, this is your `C:\Users\` directory. NOTE: For Windows users, you can denote `C:\Users\` as `/c/Users/`.
