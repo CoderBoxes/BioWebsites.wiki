@@ -1,8 +1,8 @@
 ## How to Use Git
-To use git, I will demonstrate with Git Bash on Windows. Git can be downloaded and installed here: git-scm.com
+To use git, I will demonstrate with Git Bash on Windows. Git can be downloaded and installed here: <git-scm.com>
 ---
 ### Step 1 - Install Git
-Go to git-scm.com and download the Git packages for your OS.
+Go to <git-scm.com> and download the Git packages for your OS.
 
 ### Step 2 - Start Git Bash
 The first time you load Git Bash, you will start in your `/home` directory. For Windows users, this is your `C:\Users\` directory. NOTE: For Windows users, you can denote `C:\Users\` as `/c/Users/`.
@@ -76,7 +76,7 @@ Let's try using the remote we added in the previous step. Try the `git push` com
 
 ### Step 14 - Let's go see our commit!
 ![logo](https://i.imgur.com/7EAAteH.png)
-Our commit should now be visible in the BioWebsites repository for others to see. Navigate to https://github.com/CoderBoxes/BioWebsites and change branches with the select box as shown.
+Our commit should now be visible in the BioWebsites repository for others to see. Navigate to <https://github.com/CoderBoxes/BioWebsites> and change branches with the select box as shown.
 
 ![logo](https://i.imgur.com/YA50hzO.png)
 Once changed to your branch, you can see the files you added to the repository and the commits you made that show changes to the files in your branch. To view the files, simply click the link to `index.html`
