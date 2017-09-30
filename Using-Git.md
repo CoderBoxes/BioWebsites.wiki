@@ -65,12 +65,13 @@ Before creating your branch, first understand why we do this. Branching in repos
 
 Now with the basic purpose explained, create your first branch using your GitHub username with the `git branch [name]` command. You'll notice that we are still on the `(master)` branch afterwards. This is due to the fact that Git makes no assumptions when you give it commands. You must be explicit with all your commands as a precautionary measure. To switch to your new branch, you must check it out as shown with the `git checkout [branch]` command. After checking out your new branch you will see `(master)` change in the context.
 
-Now that we're using our new branch, stage our new change with `git add --all` (the --all flag stages every file that was changed), then create a new commit with this command: `git commit -m "Our first commit to push to the remote repo"`
+
 
 ### Step 11 - Make an additional change for our first commit to push!
 ![logo](https://i.imgur.com/YTn4yyD.png)
 
 Let's go back to the `index.html` file and add one line to it. This will be what we push to the BioWebsites repository.
+Now that we're using our new branch, stage our new change with `git add --all` (the --all flag stages every file that was changed), then create a new commit with this command: `git commit -m "Our first commit to push to the remote repo"`
 
 ### Step 12 - Setup our remote to the BioWebsites repository so we can push our change
 ![logo](https://i.imgur.com/A7HGsLi.png)
